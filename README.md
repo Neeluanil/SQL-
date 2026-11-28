@@ -1,2 +1,2 @@
 
-SQL Beginner Level Projects | Database Management, Querying &amp; Data Analysis
+SQL  Level Projects | Database Management, Querying &amp; Data Analysis
